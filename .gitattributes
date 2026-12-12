@@ -1,0 +1,2 @@
+# shell scripts run on Linux (e.g. the NAS): never convert them to CRLF
+*.sh text eol=lf
